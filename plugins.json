@@ -70,5 +70,29 @@
         "description": "1 siteli paket: HD F\u0130LM CEHENEM\u0130 ",
         "url": "https://raw.githubusercontent.com/canilk43-lang/ilkcan/builds/IlkcanPaket.cs3",
         "name": "IlkcanPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+        "fileHash": "sha256-ea7b5847bf326a1c40d281f5eee1de9a12f5ff75c0d0a779f9887a70467197ca",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/ilkcan",
+        "fileSize": 132370,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "ilkcan43"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "SELCUKFLIX",
+        "description": "SEL\u00c7UK FL\u0130X  (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/ilkcan/builds/SELCUKFLIX.cs3",
+        "name": "SELCUKFLIX"
     }
 ]
