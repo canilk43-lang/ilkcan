@@ -22,5 +22,29 @@
         "description": "HD F\u0130LM CEHENEM\u0130  (hdfilmcehennemi.is) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/canilk43-lang/ilkcan/builds/HDFILMCEHENEMI.cs3",
         "name": "HDFILMCEHENEMI"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.is&sz=128",
+        "fileHash": "sha256-bc705ef7c5f5ae5d545116f16eed45ff4fe8c24d227243c9457d8bc24b903f3a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/ilkcan",
+        "fileSize": 132789,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "ilkcan43"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12001,
+        "internalName": "IlkcanPaket",
+        "description": "1 siteli paket: HD F\u0130LM CEHENEM\u0130 ",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/ilkcan/builds/IlkcanPaket.cs3",
+        "name": "IlkcanPaket"
     }
 ]
