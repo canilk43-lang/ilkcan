@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.is&sz=128",
+        "fileHash": "sha256-0d5373ab5eb8b560fca4d52b52cf83cd91ba6d6238b84c05fd1789b743fb2f3a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/canilk43-lang/ilkcan",
+        "fileSize": 132824,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "ilkcan43"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
+        ],
+        "version": 12005,
+        "internalName": "HDFILMCEHENEMI",
+        "description": "HD F\u0130LM CEHENEM\u0130  (hdfilmcehennemi.is) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/canilk43-lang/ilkcan/builds/HDFILMCEHENEMI.cs3",
+        "name": "HDFILMCEHENEMI"
+    }
+]
