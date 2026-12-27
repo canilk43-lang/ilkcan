@@ -1,0 +1,30 @@
+{
+  "name": "ilk can _eklentilerim",
+  "version": "2026.12.27",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "ilkcan43",
+  "scrapers": [
+    {
+      "id": "hdfilmcehenemi",
+      "name": "HD FİLM CEHENEMİ ",
+      "description": "hdfilmcehennemi.is — Pêvek ile üretildi",
+      "version": "12.0.5",
+      "author": "ilkcan43",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehenemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.is&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ilk can _eklentilerim",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/canilk43-lang/ilkcan/builds/plugins.json"
+  ]
+}
