@@ -12,3 +12,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 ## Siteler
 - **HD FİLM CEHENEMİ ** — https://www.hdfilmcehennemi.is
 
+## Paketler
+- **ilkcan**: hdfilmcehenemi
