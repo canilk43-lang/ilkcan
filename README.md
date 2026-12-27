@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-l
 ## Siteler
 - **FİLM MAKİNESİ ** — https://filmmakinesi.to
 - **HD FİLM CEHENEMİ ** — https://www.hdfilmcehennemi.is
+- **SELÇUK FLİX ** — https://selcukflix.app
 
 ## Paketler
 - **ilkcan**: hdfilmcehenemi

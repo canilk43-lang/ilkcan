@@ -1,13 +1,14 @@
 {
-  "builtAt": "2026-12-27T17:02:58.900Z",
+  "builtAt": "2026-12-27T17:22:05.597Z",
   "repo": "canilk43-lang/ilkcan",
-  "sites": 2,
+  "sites": 3,
   "bundles": 1,
   "cloudstreamModules": [
     "FILMMAKINESI",
     "HDFILMCEHENEMI",
+    "SELCUKFLIX",
     "IlkcanPaket"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 3,
   "errors": []
 }
