@@ -9,7 +9,8 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/canilk43-lang/ilkcan/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
+- FİLM MAKİNESİ  — https://filmmakinesi.to
 - HD FİLM CEHENEMİ  — https://www.hdfilmcehennemi.is
 
 ## Paketler
